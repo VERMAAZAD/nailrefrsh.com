@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+
+<title>About Nail Refresh® | Our Mission, Quality & Botanical Nail Care Commitment</title>
+
+<meta name="description" content="Learn about Nail Refresh®, our nail care mission, carefully selected botanical ingredients, quality-focused standards, and commitment to supporting healthier-looking nails and everyday nail wellness.">
+
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="Amanda Reynolds">
+<meta name="language" content="English">
+
+<link rel="canonical" href="https://nailrefrsh.com/about">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="About Nail Refresh® | Our Mission, Quality & Botanical Nail Care Commitment">
+<meta property="og:description" content="Discover the story behind Nail Refresh®, our ingredient philosophy, quality standards, and dedication to providing trusted nail care information for healthier-looking nails.">
+<meta property="og:url" content="https://nailrefrsh.com/about">
+<meta property="og:image" content="https://nailrefrsh.com/assets/images/three-hero-bottle-pack-nailrefresh.webp">
+<meta property="og:site_name" content="Nail Refresh Official">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="About Nail Refresh® | Our Mission, Quality & Botanical Nail Care Commitment">
+<meta name="twitter:description" content="Explore the Nail Refresh story, our quality-first approach, carefully selected botanical ingredients, and commitment to helping customers make informed nail care decisions.">
+<meta name="twitter:image" content="https://nailrefrsh.com/assets/images/three-hero-bottle-pack-nailrefresh.webp">
+
+<link rel="icon" type="image/x-icon" href="./favicon-nr.ico">
+
+<!-- Organization -->
+<script type="application/ld+json">
+{
+"@context":"https://schema.org",
+"@type":"Organization",
+"@id":"https://nailrefrsh.com/#organization",
+"name":"Nail Refresh",
+"url":"https://nailrefrsh.com/",
+"logo":"https://nailrefrsh.com/assets/images/three-hero-bottle-pack-nailrefresh.webp",
+"image":"https://nailrefrsh.com/assets/images/three-hero-bottle-pack-nailrefresh.webp",
+"description":"Nail Refresh provides educational information about a botanical nail care oil formulated with carefully selected essential oils and plant extracts to complement healthier-looking nails, cuticle care, and an everyday grooming routine.",
+"foundingDate":"2024",
+"contactPoint":{
+"@type":"ContactPoint",
+"contactType":"Customer Support",
+"url":"https://nailrefrsh.com/contact-us"
+},
+"sameAs":[
+"https://nailrefrsh.com/about"
+]
+}
+</script>
+
+<!-- About Page -->
+<script type="application/ld+json">
+{
+"@context":"https://schema.org",
+"@type":"AboutPage",
+"name":"About Nail Refresh",
+"url":"https://nailrefrsh.com/about",
+"description":"Learn about Nail Refresh, our nail care philosophy, quality standards, ingredient approach, and commitment to providing trustworthy product information.",
+"isPartOf":{
+"@type":"WebSite",
+"name":"Nail Refresh Official",
+"url":"https://nailrefrsh.com/"
+},
+"publisher":{
+"@id":"https://nailrefrsh.com/#organization"
+},
+"mainEntity":{
+"@type":"Organization",
+"name":"Nail Refresh",
+"description":"Nail Refresh is dedicated to transparency, quality-focused manufacturing, educational nail care content, and helping customers make informed purchasing decisions."
+}
+}
+</script>
+
+<!-- Breadcrumb -->
+<script type="application/ld+json">
+{
+"@context":"https://schema.org",
+"@type":"BreadcrumbList",
+"itemListElement":[
+{
+"@type":"ListItem",
+"position":1,
+"name":"Home",
+"item":"https://nailrefrsh.com/"
+},
+{
+"@type":"ListItem",
+"position":2,
+"name":"About Nail Refresh",
+"item":"https://nailrefrsh.com/about"
+}
+]
+}
+</script>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="./assets/css/styles.css"/>
+<link rel="stylesheet" href="./assets/css/pages.css"/>
+<link rel="stylesheet" href="./assets/css/about.css"/>
+
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <a href="https://nailrefrsh.com/" class="nav-logo">Nail Refresh</a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="https://nailrefrsh.com/#how-it-works">How It Works</a></li>
+      <li><a href="https://nailrefrsh.com/#ingredients">Ingredients</a></li>
+      <li><a href="https://nailrefrsh.com/#reviews">Reviews</a></li>
+      <li><a href="https://nailrefrsh.com/#faq">FAQ</a></li>
+    </ul>
+
+    <div class="nav-right">
+      <a href="https://nailrefrsh.com/order" class="nav-btn" aria-label="Search">Order Now</a>
+      <button class="nav-burger" id="navBurger" aria-label="Toggle menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- BREADCRUMB -->
+<div class="page-breadcrumb">
+  <div class="page-breadcrumb-inner">
+    <a href="https://nailrefrsh.com/">
+      <i class="fa-solid fa-house" style="font-size:13px"></i> Home
+    </a>
+    <i class="fa-solid fa-chevron-right"></i>
+    <span>About Nail Refresh</span>
+  </div>
+</div>
+
+<!-- HERO -->
+<div class="page-hero">
+
+  <p class="page-eyebrow">
+    <i class="fa-solid fa-hand-sparkles"></i>
+    About Nail Refresh
+  </p>
+
+  <h1>Supporting Healthier-Looking Nails With Trusted Daily Botanical Care</h1>
+
+  <p class="page-hero-sub">
+    Nail Refresh is designed for adults who want a convenient botanical nail oil to complement daily nail and cuticle care. Our philosophy centers on quality ingredients, transparent product information, and responsible nail care education. By combining Nail Refresh with good hygiene, regular trimming, and healthy daily habits, individuals can build a sustainable routine that supports long-term nail wellness.
+  </p>
+
+  <div class="about-hero-pills">
+    <span class="about-hero-pill">
+      <i class="fa-solid fa-seedling"></i>
+      Botanical Essential Oils
+    </span>
+
+    <span class="about-hero-pill">
+      <i class="fa-solid fa-award"></i>
+      Quality Manufacturing
+    </span>
+
+    <span class="about-hero-pill">
+      <i class="fa-solid fa-shield-check"></i>
+      180-Day Satisfaction Guarantee
+    </span>
+
+    <span class="about-hero-pill">
+      <i class="fa-solid fa-book-open"></i>
+      Honest Nail Care Information
+    </span>
+  </div>
+
+</div>
+
+<!-- OUR STORY -->
+<div class="story-wrap">
+
+  <div class="story-img-block">
+    <div class="story-img-main">
+      <img src="./assets/images/six-bottle-pack-nailrefresh.webp" alt="Nail Refresh Botanical Nail Care Oil" loading="lazy"/>
+    </div>
+
+    <div class="story-img-badge">
+      <span class="story-img-badge-num">180</span>
+      <span class="story-img-badge-label">Day Satisfaction<br>Guarantee</span>
+    </div>
+  </div>
+
+  <div class="story-text">
+
+    <p class="s-tag">
+      <i class="fa-solid fa-book-open" style="margin-right:6px"></i>
+      Our Mission
+    </p>
+
+    <h2>The Vision Behind Nail Refresh</h2>
+
+    <p>
+      Nail Refresh was created with a simple goal: to provide adults with a convenient botanical nail oil that fits naturally into a daily grooming routine. Instead of promoting harsh treatments, the formula is intended to complement good hygiene, regular trimming, proper hydration, and consistent nail care habits that support healthier-looking nails over time.
+    </p>
+
+    <p>
+      Every aspect of Nail Refresh reflects our commitment to quality, transparency, and informed decision-making. We focus on carefully selected botanical oils, clear product information, and educational resources that help customers understand how topical nail care can become part of a broader personal care routine.
+    </p>
+
+    <p>
+      We believe lasting nail wellness comes from consistency rather than quick fixes. That's why Nail Refresh emphasizes responsible daily application, customer satisfaction, and quality-focused manufacturing standards while encouraging healthy nail habits that support overall well-groomed hands and feet.
+    </p>
+
+    <div class="trust-strip" style="margin-top:20px">
+      <span class="trust-badge"><i class="fa-solid fa-award"></i> Trusted Quality Standards</span>
+      <span class="trust-badge"><i class="fa-solid fa-flask"></i> Carefully Selected Botanical Blend</span>
+      <span class="trust-badge"><i class="fa-solid fa-heart"></i> Daily Nail & Cuticle Support</span>
+    </div>
+
+  </div>
+
+</div>
+
+<!-- MISSION & VALUES -->
+<section class="mission-section">
+  <div class="mission-inner">
+
+    <p class="s-tag center">
+      <i class="fa-solid fa-bullseye" style="margin-right:6px"></i>
+      Our Commitment
+    </p>
+
+    <h2 class="s-heading center">The Core Values Behind Every Nail Refresh Formula</h2>
+
+    <p class="s-sub center">
+      At Nail Refresh, our mission is to promote responsible nail care through quality botanical ingredients, transparent information, and customer-focused support. We believe that healthier-looking nails begin with healthy daily choices, and our formula is designed to complement—not replace—good hygiene and nail hygiene practices.
+    </p>
+
+    <div class="mission-grid">
+
+      <div class="mission-card">
+        <div class="mission-card-icon">
+          <i class="fa-solid fa-book-open"></i>
+        </div>
+
+        <h3>Clear & Honest Information</h3>
+
+        <p>
+          Nail Refresh provides straightforward product details, ingredient information, and usage guidance so customers can confidently understand what they're purchasing and make informed nail care decisions.
+        </p>
+      </div>
+
+      <div class="mission-card">
+        <div class="mission-card-icon">
+          <i class="fa-solid fa-seedling"></i>
+        </div>
+
+        <h3>Botanical Ingredient Selection</h3>
+
+        <p>
+          Our formula features carefully chosen essential oils and plant extracts commonly used in modern nail care products to support cuticle hydration, everyday grooming, and a healthier-looking nail surface.
+        </p>
+      </div>
+
+      <div class="mission-card">
+        <div class="mission-card-icon">
+          <i class="fa-solid fa-hand-sparkles"></i>
+        </div>
+
+        <h3>Care Beyond The Oil</h3>
+
+        <p>
+          We encourage proper trimming, hand and foot hygiene, adequate hydration, and consistent daily habits because lasting nail wellness comes from an overall healthy grooming routine.
+        </p>
+      </div>
+
+      <div class="mission-card">
+        <div class="mission-card-icon">
+          <i class="fa-solid fa-award"></i>
+        </div>
+
+        <h3>Quality-Focused Production</h3>
+
+        <p>
+          Nail Refresh is produced with an emphasis on manufacturing quality, ingredient consistency, and dependable production standards to help deliver a reliable nail care experience.
+        </p>
+      </div>
+
+      <div class="mission-card">
+        <div class="mission-card-icon">
+          <i class="fa-solid fa-handshake-angle"></i>
+        </div>
+
+        <h3>Customer Confidence</h3>
+
+        <p>
+          We strive to create a positive experience through educational resources, responsive customer support, secure ordering, and transparent product information from start to finish.
+        </p>
+      </div>
+
+      <div class="mission-card">
+        <div class="mission-card-icon">
+          <i class="fa-solid fa-chart-line"></i>
+        </div>
+
+        <h3>Sustainable Care Routine Support</h3>
+
+        <p>
+          Instead of promising unrealistic overnight results, Nail Refresh is designed to become part of a long-term nail care routine that supports healthy habits, consistency, and everyday cuticle balance.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- STATS BANNER -->
+<div class="about-stats-banner">
+  <div class="about-stats-inner">
+
+    <div class="about-stat">
+      <div class="about-stat-num">9+</div>
+      <div class="about-stat-label">Carefully Selected Botanical Ingredients</div>
+    </div>
+
+    <div class="about-stat">
+      <div class="about-stat-num">180</div>
+      <div class="about-stat-label">Day Satisfaction Guarantee</div>
+    </div>
+
+    <div class="about-stat">
+      <div class="about-stat-num">Daily</div>
+      <div class="about-stat-label">Nail & Cuticle Care Support</div>
+    </div>
+
+    <div class="about-stat">
+      <div class="about-stat-num">GMP</div>
+      <div class="about-stat-label">Quality-Focused Manufacturing</div>
+    </div>
+
+  </div>
+</div>
+
+<!-- INGREDIENT PROMISE -->
+<div class="ingr-promise-wrap">
+  <div>
+
+    <p class="s-tag">
+      <i class="fa-solid fa-seedling" style="margin-right:6px"></i>
+      The Nail Refresh Blend
+    </p>
+
+    <h2 class="s-heading">
+      A Carefully Crafted Botanical Formula To Support Your Daily Nail Care Routine
+    </h2>
+
+    <p style="font-size:17px;color:var(--muted);line-height:1.85;margin-bottom:18px">
+      Nail Refresh combines a thoughtfully selected blend of essential oils and naturally sourced ingredients chosen for their complementary roles in daily nail wellness. The formula is designed to fit alongside good hygiene, regular trimming, and healthy grooming habits, providing convenient topical support for adults focused on healthier-looking nails and well-conditioned cuticles.
+    </p>
+
+    <ul class="ingr-promise-list">
+
+      <li>
+        <i class="fa-solid fa-circle-check"></i>
+        <span><strong>Australian Tea Tree Oil</strong> — A widely recognized botanical oil commonly included in nail care formulas to help cleanse the nail surface as part of a daily hygiene routine.</span>
+      </li>
+
+      <li>
+        <i class="fa-solid fa-circle-check"></i>
+        <span><strong>Thyme & Oregano Oils</strong> — Naturally occurring plant compounds frequently included in topical formulations designed to support clean, healthy-looking nails and skin.</span>
+      </li>
+
+      <li>
+        <i class="fa-solid fa-circle-check"></i>
+        <span><strong>Sweet Almond Oil & Jojoba Oil</strong> — Lightweight botanical carrier oils valued for their moisturizing properties that help soften dry cuticles without a greasy feel.</span>
+      </li>
+
+      <li>
+        <i class="fa-solid fa-circle-check"></i>
+        <span><strong>Rosehip Oil</strong> — Naturally rich in essential fatty acids, this botanical oil helps condition dry nails and surrounding skin as part of an everyday care routine.</span>
+      </li>
+
+      <li>
+        <i class="fa-solid fa-circle-check"></i>
+        <span><strong>Aloe Vera & Glycerin</strong> — Naturally occurring hydrating ingredients selected to complement moisture retention and support the complete Nail Refresh formula.</span>
+      </li>
+
+      <li>
+        <i class="fa-solid fa-circle-check"></i>
+        <span><strong>Complete Botanical Nail Care Blend</strong> — Nail Refresh brings together carefully selected plant ingredients to provide convenient daily topical support that works alongside good hygiene, proper trimming, and consistent nail care.</span>
+      </li>
+
+    </ul>
+
+    <a href="https://nailrefrsh.com/#ingredients"
+       style="display:inline-flex;align-items:center;gap:8px;font-size:16px;font-weight:800;color:var(--green);text-decoration:underline;text-underline-offset:3px;margin-top:8px">
+      <i class="fa-solid fa-flask-vial"></i>
+      Explore The Complete Nail Refresh Ingredient List
+    </a>
+
+  </div>
+
+  <div class="ingr-promise-img">
+    <img src="./assets/images/three-hero-bottle-pack-nailrefresh.webp"
+         alt="Nail Refresh Botanical Nail Care Formula"
+         loading="lazy"/>
+  </div>
+</div>
+
+<!-- MANUFACTURING STANDARDS -->
+<section class="manufacturing-section">
+  <div class="manufacturing-inner">
+
+    <p class="s-tag center">
+      <i class="fa-solid fa-industry" style="margin-right:6px"></i>
+      Quality Commitment
+    </p>
+
+    <h2 class="s-heading center">
+      The Quality Standards Behind Every Bottle Of Nail Refresh
+    </h2>
+
+    <p class="s-sub center">
+      Nail Refresh is developed with a focus on ingredient quality, manufacturing consistency, and customer confidence. From selecting botanical oils to final packaging, every stage is designed to support a dependable nail care experience while maintaining high standards of product integrity and transparency.
+    </p>
+
+    <div class="manufacturing-grid">
+
+      <div class="mfg-card">
+        <div class="mfg-icon">
+          <i class="fa-solid fa-award"></i>
+        </div>
+
+        <div class="mfg-text">
+          <h4>Quality-Focused Manufacturing</h4>
+          <p>
+            Nail Refresh is produced using recognized manufacturing practices that emphasize product consistency, cleanliness, and careful quality control throughout the production process.
+          </p>
+        </div>
+      </div>
+
+
+      <div class="mfg-card">
+        <div class="mfg-icon">
+          <i class="fa-solid fa-seedling"></i>
+        </div>
+
+        <div class="mfg-text">
+          <h4>Premium Botanical Ingredients</h4>
+          <p>
+            Every ingredient is thoughtfully selected to complement the complete formula, creating a balanced blend that supports nail conditioning, cuticle hydration, and everyday grooming goals.
+          </p>
+        </div>
+      </div>
+
+
+      <div class="mfg-card">
+        <div class="mfg-icon">
+          <i class="fa-solid fa-shield-heart"></i>
+        </div>
+
+        <div class="mfg-text">
+          <h4>Commitment To Transparency</h4>
+          <p>
+            We prioritize clear product information, responsible ingredient selection, and accurate labeling so customers can make informed nail care decisions with greater confidence.
+          </p>
+        </div>
+      </div>
+
+
+      <div class="mfg-card">
+        <div class="mfg-icon">
+          <i class="fa-solid fa-box-open"></i>
+        </div>
+
+        <div class="mfg-text">
+          <h4>Reliable Product Consistency</h4>
+          <p>
+            Consistent production standards help ensure that every bottle of Nail Refresh delivers the same carefully prepared formula, making it easy to include in a long-term daily nail care routine.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- MEET THE RESEARCHER -->
+<section class="team-section">
+  <div class="team-inner">
+
+    <p class="s-tag center">
+      <i class="fa-solid fa-user-graduate" style="margin-right:6px"></i>
+      Editorial Commitment
+    </p>
+
+    <h2 class="s-heading center">
+      The Nail Care Content Expert Behind Our Nail Refresh Resources
+    </h2>
+
+    <p class="s-sub center">
+      Our Nail Refresh educational content is created to help readers better understand botanical nail oils, essential oil ingredients, healthy nail habits, and balanced grooming practices. Every page is developed with a strong commitment to factual accuracy, transparency, and user-focused nail care education.
+    </p>
+
+    <div class="team-card-large">
+
+      <div class="team-avatar-lg">AR</div>
+
+      <div class="team-info">
+
+        <h3>Amanda Reynolds</h3>
+
+        <p class="team-role">
+          <i class="fa-solid fa-book-medical" style="margin-right:5px"></i>
+          Editorial Researcher & Nail Care Content Specialist
+        </p>
+
+        <p>
+          Amanda Reynolds specializes in researching botanical oils, essential oil ingredients, cuticle care, and healthy grooming topics. Her work focuses on transforming ingredient research into practical, easy-to-understand information that helps readers make informed decisions about nail care products such as Nail Refresh.
+        </p>
+
+        <p>
+          Every Nail Refresh article follows a structured editorial review process that prioritizes balanced information, ingredient transparency, and responsible communication. Our goal is to educate readers with trustworthy, easy-to-read content that follows Google EEAT principles while avoiding exaggerated or misleading cosmetic claims.
+        </p>
+
+        <div class="team-badges">
+          <span class="team-badge-pill"><i class="fa-solid fa-microscope"></i> Botanical Ingredient Research</span>
+          <span class="team-badge-pill"><i class="fa-solid fa-book-open"></i> Evidence-Conscious Content</span>
+          <span class="team-badge-pill"><i class="fa-solid fa-clipboard-check"></i> Editorial Quality Review</span>
+          <span class="team-badge-pill"><i class="fa-solid fa-shield-halved"></i> Transparent Nail Care Education</span>
+        </div>
+
+        <div style="margin-top:16px">
+          <a href="./about-author" style="font-size:16px;font-weight:800;color:var(--green);text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center;gap:7px">
+            <i class="fa-solid fa-arrow-right"></i>
+            Discover Our Editorial Guidelines
+          </a>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- GUARANTEE -->
+<div class="guarantee-section">
+  <div class="guarantee-inner">
+
+    <div class="guarantee-icon">
+      <i class="fa-solid fa-shield-halved"></i>
+    </div>
+
+    <h2>180-Day Customer Satisfaction Guarantee</h2>
+
+    <p>
+      Every eligible purchase made through the official Nail Refresh website is protected by a 180-day customer satisfaction guarantee provided by the manufacturer. This policy allows customers to try Nail Refresh with added confidence while enjoying access to official customer support and genuine product quality. For complete eligibility requirements and refund details, please review the manufacturer's official guarantee policy before ordering.
+    </p>
+
+  </div>
+</div>
+<!-- ABOUT PAGE FAQ -->
+<section class="section faq-section">
+  <div class="section-inner">
+
+    <p class="s-tag center">
+      <i class="fa-solid fa-circle-question" style="margin-right:6px"></i>
+      Nail Refresh Frequently Asked Questions
+    </p>
+
+    <h2 class="s-heading center">
+      Frequently Asked Questions About Nail Refresh
+    </h2>
+
+    <p class="s-sub center" style="margin-bottom:40px">
+      Find helpful answers to common questions about Nail Refresh, including how it fits into a daily nail care routine, ingredient quality, recommended use, ordering, shipping, and customer satisfaction. Our goal is to provide clear and reliable information so you can shop with confidence.
+    </p>
+
+    <div class="about-faq-list faq-list">
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          What is Nail Refresh?<i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="faq-answer">
+          Nail Refresh is a daily botanical nail care oil created to help support healthier-looking nails and well-conditioned cuticles. It features a blend of carefully selected essential oils that work best when combined with good hygiene, regular trimming, and consistent daily care.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          How does Nail Refresh fit into a daily nail care routine?<i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="faq-answer">
+          Nail Refresh is designed to support your existing nail care routine rather than replace healthy habits. Applying it daily as directed while maintaining proper hygiene, trimming, and cuticle hydration can help you stay committed to your nail care goals.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          What ingredients are included in Nail Refresh?<i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="faq-answer">
+          Nail Refresh contains a blend of botanical oils and naturally sourced ingredients selected for inclusion in a daily nail care formula. For the complete ingredient list and application details, always review the official product label before use.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          Who can use Nail Refresh?<i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="faq-answer">
+          Nail Refresh is intended for adults seeking topical nail care support as part of a daily grooming routine. If you have sensitive skin, allergies, or a medical condition affecting your nails, consult your healthcare provider before using any topical nail care product.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          How should I apply Nail Refresh?<i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="faq-answer">
+          Follow the application instructions provided on the official Nail Refresh label. Applying the oil consistently each day to clean, dry nails, together with good hygiene practices, is recommended for the best overall experience.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          How long should I use Nail Refresh?<i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="faq-answer">
+          Since nail care goals vary from person to person, many customers choose to use Nail Refresh consistently for an extended period while maintaining healthy daily habits. Individual experiences and timelines may differ.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          Is Nail Refresh manufactured under quality standards?<i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="faq-answer">
+          According to the manufacturer, Nail Refresh is produced in facilities that follow recognized quality manufacturing practices with an emphasis on ingredient consistency, product quality, and customer confidence.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          Where can I buy authentic Nail Refresh?<i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="faq-answer">
+          To help ensure product authenticity, current promotional pricing, customer support, and eligibility for the manufacturer's satisfaction guarantee, purchase Nail Refresh directly from the official website.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          Does Nail Refresh include a money-back guarantee?<i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="faq-answer">
+          Yes. Official Nail Refresh purchases are backed by a 180-day money-back guarantee. Customers should review the official refund policy for complete return instructions, eligibility requirements, and applicable terms.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          How is my Nail Refresh order shipped?<i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="faq-answer">
+          Shipping times depend on your delivery location and carrier availability. Once your order has been processed, tracking details are generally provided so you can follow your shipment until it arrives.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          Can Nail Refresh replace proper nail hygiene?<i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="faq-answer">
+          No. Nail Refresh is intended to complement—not replace—good nail hygiene. Regular trimming, cleaning, moisturizing, and protecting your nails remain essential parts of long-term nail wellness.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          Why do customers choose Nail Refresh?<i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="faq-answer">
+          Many customers appreciate Nail Refresh because it offers a convenient daily botanical formula, carefully selected ingredients, flexible package options, secure ordering, and a generous 180-day satisfaction guarantee from the official website.
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- BOTTOM CTA -->
+<div class="about-cta-section">
+
+  <h2>Start Your Nail Care Journey With Nail Refresh Today</h2>
+
+  <p>
+    Whether you're beginning a healthier nail care routine or building on your current one, Nail Refresh offers convenient daily botanical support designed to complement good hygiene, regular trimming, and long-term nail wellness goals. Explore the official package options and choose the one that best matches your routine.
+  </p>
+
+  <div class="about-cta-btns">
+
+    <a href="https://nailrefrsh.com/order" class="about-cta-primary" target="_blank" rel="nofollow">
+      <i class="fa-solid fa-bag-shopping"></i> Order Official Nail Refresh
+    </a>
+
+    <a href="https://nailrefrsh.com/#ingredients" class="about-cta-ghost">
+      <i class="fa-solid fa-leaf"></i> View Ingredient Details
+    </a>
+
+  </div>
+
+  <div class="bottom-guarantee" style="margin-top:28px">
+
+    <div class="b-g-item">
+      <i class="fa-solid fa-shield-halved"></i> 180-Day Satisfaction Guarantee
+    </div>
+
+    <div class="b-g-item">
+      <i class="fa-solid fa-truck-fast"></i> Secure & Fast Delivery
+    </div>
+
+    <div class="b-g-item">
+      <i class="fa-solid fa-lock"></i> Safe Encrypted Checkout
+    </div>
+
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-inner">
+
+    <div>
+      <div class="foot-logo">
+        <i class="fa-solid fa-leaf"></i> Nail Refresh
+      </div>
+
+      <p class="foot-desc">
+        Nail Refresh is a modern botanical nail care oil created to support healthier-looking nails, well-conditioned cuticles, and everyday grooming. Formulated with carefully selected essential oils, Nail Refresh is designed to complement a healthy routine that includes good hygiene, regular trimming, proper hydration, and consistent daily care habits.
+      </p>
+
+      <p class="foot-disc">
+        * These statements have not been evaluated by the Food and Drug Administration (FDA). Nail Refresh is not intended to diagnose, treat, cure, or prevent any disease. Results may vary between individuals. Consult your healthcare professional before using any new topical product, especially if you have sensitive skin, a nail or skin condition, or are prone to allergic reactions.
+      </p>
+
+      <p class="foot-disc" style="margin-top:8px">
+        <strong>Editorial Notice:</strong> All content is independently researched and created with a focus on accuracy, transparency, and providing helpful nail care information. Updated July 2026.
+      </p>
+    </div>
+
+
+    <div class="foot-col">
+      <h5>Explore</h5>
+      <ul>
+        <li><a href="https://nailrefrsh.com/#how-it-works">How Nail Refresh Works</a></li>
+        <li><a href="https://nailrefrsh.com/#ingredients">Nail Refresh Ingredients</a></li>
+        <li><a href="https://nailrefrsh.com/#reviews">Customer Experiences</a></li>
+        <li><a href="https://nailrefrsh.com/#faq">Nail Refresh FAQs</a></li>
+      </ul>
+    </div>
+
+
+    <div class="foot-col">
+      <h5>Official Store</h5>
+      <ul>
+        <li><a href="https://nailrefrsh.com/order" target="_blank" rel="nofollow">Official Nail Refresh Website</a></li>
+        <li><a href="https://nailrefrsh.com/order" target="_blank" rel="nofollow">Special Offers</a></li>
+        <li><a href="https://nailrefrsh.com/order" target="_blank" rel="nofollow">Bottle Packages</a></li>
+        <li><a href="https://nailrefrsh.com/order" target="_blank" rel="nofollow">Order Nail Refresh</a></li>
+      </ul>
+    </div>
+
+
+    <div class="foot-col">
+      <h5>Resources</h5>
+      <ul>
+        <li><a href="https://nailrefrsh.com/about">About Nail Refresh</a></li>
+        <li><a href="https://nailrefrsh.com/about-author">About Our Editorial Team</a></li>
+        <li><a href="https://nailrefrsh.com/privacy-policy">Privacy Policy</a></li>
+        <li><a href="https://nailrefrsh.com/terms">Terms &amp; Conditions</a></li>
+        <li><a href="https://nailrefrsh.com/affiliate-disclosure">Affiliate Disclosure</a></li>
+      </ul>
+    </div>
+
+
+  </div>
+
+
+  <div class="foot-bottom">
+
+    <p>&copy; 2026 Nail Refresh®. All Rights Reserved.</p>
+
+  </div>
+</footer>
+
+<script>
+// Mobile nav toggle
+document.getElementById('navBurger').addEventListener('click', function () {
+  const nav = document.getElementById('navLinks');
+  nav.classList.toggle('open');
+  this.querySelector('i').className = nav.classList.contains('open') ? 'fa-solid fa-xmark' : 'fa-solid fa-bars';
+});
+
+// FAQ accordion (matches index pattern)
+function toggleFaq(btn) {
+  const answer = btn.nextElementSibling;
+  const isOpen = btn.classList.contains('open');
+
+  // Close all
+  document.querySelectorAll('.faq-btn.open').forEach(b => {
+    b.classList.remove('open');
+    b.nextElementSibling.classList.remove('open');
+  });
+
+  if (!isOpen) {
+    btn.classList.add('open');
+    answer.classList.add('open');
+  }
+}
+</script>
+
+</body>
+</html>
